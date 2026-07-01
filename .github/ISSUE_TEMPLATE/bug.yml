@@ -1,0 +1,53 @@
+name: 🐞 Bug
+description: Something is broken or behaving incorrectly.
+title: "<what's broken, specifically>"
+type: Bug
+labels:
+  - bug
+  - needs triage
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What's happening
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+    validations:
+      required: true
+  - type: dropdown
+    id: env
+    attributes:
+      label: Where does it happen?
+      description: A triager applies the matching env:* label.
+      options:
+        - Production
+        - Dev
+        - Both
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: criticality
+    attributes:
+      label: Criticality
+      options:
+        - "critical — drop everything"
+        - "high — address this cycle"
+        - "medium — normal priority"
+        - "low — nice to fix"
+    validations:
+      required: true

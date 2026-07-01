@@ -1,0 +1,8 @@
+# Controls the "New issue" chooser.
+# Set blank_issues_enabled: false to FORCE everyone through a form (no freeform issues).
+# Left true for now so quick capture still works — flip when the team is used to the forms.
+blank_issues_enabled: true
+contact_links:
+  - name: Architecture / conventions / who-owns-what
+    url: https://github.com/brownandroot/brownandroot
+    about: Check the Brown & Root knowledge base first — the answer may already be documented.

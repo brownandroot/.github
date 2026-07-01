@@ -1,0 +1,26 @@
+name: ✨ Feature
+description: A new capability or enhancement request.
+title: "<what you want to be able to do>"
+type: Feature
+labels:
+  - needs triage
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / motivation
+      description: What can't you do today, and why does it matter?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: false
+  - type: input
+    id: owner
+    attributes:
+      label: Requested by / business owner
+    validations:
+      required: false

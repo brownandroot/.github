@@ -1,0 +1,37 @@
+name: 🗂️ Epic
+description: A larger goal that groups several tasks/bugs together as sub-issues.
+title: "Epic: <outcome in a few words>"
+labels: []
+# type: Epic   # <-- uncomment after the "Epic" issue type is created org-wide (step 2)
+body:
+  - type: markdown
+    attributes:
+      value: |
+        An **Epic** is a parent, not the work itself. File each piece of work as its own
+        **Task**/**Bug** issue, then attach them here in the **Sub-issues** panel (right
+        sidebar). GitHub then shows a live progress bar as children close.
+
+        Do **not** track the work as a checklist of pasted links — use real sub-issues so the
+        hierarchy stays queryable by tooling.
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome / goal
+      description: Plain English — what does "done" look like, and who is it for?
+      placeholder: "e.g. The new report form is live in production and used by site staff."
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: In scope / out of scope
+      description: What this epic covers — and explicitly what it does not.
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: Business owner
+      description: Who signs off that this is complete?
+    validations:
+      required: true

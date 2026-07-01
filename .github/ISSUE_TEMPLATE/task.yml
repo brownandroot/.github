@@ -1,0 +1,48 @@
+name: ✅ Task
+description: A concrete, self-contained piece of work (usually a child of an Epic).
+title: "<verb-first, specific summary — not \"UI\" or \"Back End\">"
+type: Task
+labels:
+  - needs triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One task = one clear deliverable. If this belongs to an Epic, open the Epic afterward
+        and add this issue in its **Sub-issues** panel.
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs to happen
+      description: A sentence or two. The title should stand alone — avoid one-word titles.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How do we know it's done?
+      value: |
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+  - type: dropdown
+    id: criticality
+    attributes:
+      label: Criticality
+      description: A triager applies the matching criticality:* label.
+      options:
+        - "critical — drop everything"
+        - "high — address this cycle"
+        - "medium — normal priority"
+        - "low — nice to fix"
+    validations:
+      required: true
+  - type: input
+    id: parent
+    attributes:
+      label: Parent Epic (optional)
+      description: "e.g. #75 — then also attach this in the Epic's Sub-issues panel."
+    validations:
+      required: false
