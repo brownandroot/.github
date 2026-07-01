@@ -2,7 +2,7 @@ name: 🗂️ Epic
 description: A larger goal that groups several tasks/bugs together as sub-issues.
 title: "Epic: <outcome in a few words>"
 labels: []
-# type: Epic   # <-- uncomment after the "Epic" issue type is created org-wide (step 2)
+type: Epic
 body:
   - type: markdown
     attributes:
