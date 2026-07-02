@@ -3,7 +3,6 @@ description: Something is broken or behaving incorrectly.
 title: "<what's broken, specifically>"
 type: Bug
 labels:
-  - bug
   - needs triage
 body:
   - type: textarea
@@ -44,6 +43,7 @@ body:
     id: criticality
     attributes:
       label: Criticality
+      description: Set during triage as the board Priority (Critical/High/Medium/Low).
       options:
         - "critical — drop everything"
         - "high — address this cycle"

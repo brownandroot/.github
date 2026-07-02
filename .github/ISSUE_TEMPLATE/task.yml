@@ -31,7 +31,7 @@ body:
     id: criticality
     attributes:
       label: Criticality
-      description: A triager applies the matching criticality:* label.
+      description: Set during triage as the board Priority (Critical/High/Medium/Low).
       options:
         - "critical — drop everything"
         - "high — address this cycle"
